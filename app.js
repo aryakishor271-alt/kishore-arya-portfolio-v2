@@ -220,49 +220,49 @@ const PREVIEWS = {
     badge: "HubSpot Academy",
     title: "SEO Certified — Kishore Arya",
     meta: "Valid: Aug 14, 2025 – Sep 13, 2026 • Code: 0d2050c6e4514ac8aefeba7dc5d89e20",
-    src: "assets/hubspot-seo-cert.jpg"
+    src: "./hubspot-seo-cert.jpg"
   },
   poster: {
     type: "image",
     badge: "Mittal School of Business, LPU",
     title: "Group Discussion & Picture Perception",
     meta: "Fluent Voices – Elite • 3rd November 2026 • Resource Person: Mr. Surya Vivek Narula",
-    src: "assets/fluent-voices-poster.jpg"
+    src: "./fluent-voices-poster.jpg"
   },
   ducatPdf: {
     type: "pdf",
     badge: "DUCAT School of AI",
     title: "Digital Marketing Professional — Certificate",
     meta: "Certificate No: 31122022884742890 • Student ID: 2025/33356 • Apr 08 – Oct 01, 2025",
-    src: "assets/docs/ducat-certificate.pdf"
+    src: "./ducat-certificate.pdf"
   },
   nsePdf: {
     type: "pdf",
     badge: "NSE Academy & Govt. of Uttarakhand",
     title: "Foundation Course in BFSI (Project GAURAV)",
     meta: "Certificate No: NAL/24-25/91806 • Date: 25-11-2024 • Mumbai",
-    src: "assets/docs/nse-bfsi-certificate.pdf"
+    src: "./nse-bfsi-certificate.pdf"
   },
   mindclubPdf: {
     type: "pdf",
     badge: "MindClub Foundation",
     title: "Fellowship Completion Letter — Team Leader Fellow",
     meta: "Reference No: M/TL/002 • Date: 2-Dec-2025 • Period: 11-Jun-2025 to 30-Nov-2025",
-    src: "assets/docs/mindclub-fellowship-completion.pdf"
+    src: "./mindclub-fellowship-completion.pdf"
   },
   fluentPdf: {
     type: "pdf",
     badge: "Fluent Voices – The Elite Club",
     title: "Certificate of Participation — GD with Pictures",
     meta: "Badge No: -EFV#0023 • Date: 3 Nov 2026 • Mentor: Surya Vivek Narula",
-    src: "assets/docs/fluent-voices-certificate.pdf"
+    src: "./fluent-voices-certificate.pdf"
   },
   resumePdf: {
     type: "pdf",
     badge: "Curriculum Vitae",
     title: "Kishore Arya — Resume (PDF)",
     meta: "MBA in Digital & Social Media Marketing | Ex-Operations Lead",
-    src: "assets/docs/Kishore_Arya_Resume.pdf"
+    src: "./Kishore_Arya_Resume.pdf"
   }
 };
 
@@ -446,7 +446,7 @@ function openResumeModal() {
     </ul>
 
     <div class="modal-actions">
-      <a href="assets/docs/Kishore_Arya_Resume.pdf" download class="btn-editorial-dark-sm">
+      <a href="./Kishore_Arya_Resume.pdf" download class="btn-editorial-dark-sm">
         Download Resume (PDF) &darr;
       </a>
       <button type="button" class="btn-editorial-outline-sm" data-preview="resumePdf">
